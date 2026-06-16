@@ -1,0 +1,6 @@
+{
+  "name": "Peachtree",
+  "description": "The digital town square and local social network for Atlanta, combining feeds, interactive maps, events, marketplace, groups, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
